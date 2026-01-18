@@ -1,0 +1,60 @@
+{% extends "accadease_app/base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<div class="container mt-5">
+    <div class="jumbotron p-5 bg-light rounded-3 text-center">
+        <h1 class="display-4">Welcome to <span class="text-primary">AccadEase</span>!</h1>
+        <p class="lead">Your all-in-one academic management system for students, courses, and announcements.</p>
+        <hr class="my-4">
+        <a class="btn btn-primary btn-lg me-2" href="{% url 'students' %}" role="button">View Students</a>
+        <a class="btn btn-success btn-lg" href="{% url 'courses' %}" role="button">View Courses</a>
+    </div>
+</div>
+
+<!-- Features Section -->
+<div class="container mt-5">
+    <div class="row text-center">
+        <div class="col-md-4 mb-3">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <i class="bi bi-people-fill display-1 text-primary"></i>
+                    <h5 class="card-title mt-3">Manage Students</h5>
+                    <p class="card-text">Add, edit, or remove students easily with our intuitive interface.</p>
+                    <a href="{% url 'students' %}" class="btn btn-primary btn-sm">Go</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <i class="bi bi-book-fill display-1 text-success"></i>
+                    <h5 class="card-title mt-3">Courses</h5>
+                    <p class="card-text">View all courses and manage course details efficiently.</p>
+                    <a href="{% url 'courses' %}" class="btn btn-success btn-sm">Go</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <i class="bi bi-megaphone-fill display-1 text-warning"></i>
+                    <h5 class="card-title mt-3">Announcements</h5>
+                    <p class="card-text">Keep everyone updated with the latest announcements.</p>
+                    <a href="{% url 'announcement_list' %}" class="btn btn-warning btn-sm">Go</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Optional Footer Call-to-Action -->
+<div class="container mt-5 text-center">
+    <div class="p-5 bg-primary text-white rounded-3">
+        <h2>Start managing your academic tasks efficiently!</h2>
+        <a href="{% url 'dashboard' %}" class="btn btn-light btn-lg mt-3">Go to Dashboard</a>
+    </div>
+</div>
+{% endblock %}

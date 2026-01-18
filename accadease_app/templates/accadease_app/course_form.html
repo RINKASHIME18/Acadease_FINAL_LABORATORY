@@ -1,0 +1,11 @@
+{% extends "accadease_app/base.html" %}
+{% block title %}{{ title }}{% endblock %}
+{% block content %}
+<h2 class="mb-4">{{ title }}</h2>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit" class="btn btn-primary">Save</button>
+    <a href="{% url 'courses' %}" class="btn btn-secondary">Cancel</a>
+</form>
+{% endblock %}
